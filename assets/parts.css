@@ -1,0 +1,21 @@
+/* Vehicle pages in parts/ (built by tools/catalog.py). Loaded before site.css. */
+:root { --orange: #ff6b35; --bg: #0a0a0a; --bg-card: #161616; --bg-input: #1a1a1a; --border: #2a2a2a; --text: #e8e8e8; --text-heading: #fff; --gold: #ffb300; --blue: #2196f3; --nav-bg: rgba(10, 10, 10, 0.92); --font-display: system-ui, sans-serif; --shadow: none; }
+:root.light { --bg: #f5f5f5; --bg-card: #fff; --bg-input: #f8f8f8; --border: #ddd; --text: #333; --text-heading: #111; --nav-bg: rgba(255, 255, 255, 0.94); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, "Nirmala UI", sans-serif; }
+a { color: var(--orange); text-decoration: none; }
+.pp-head { border-bottom: 1px solid var(--border); padding: 12px 20px; }
+.pp-head a { display: flex; align-items: center; gap: 10px; color: var(--text-heading); font-weight: 700; font-size: 14px; max-width: 1060px; margin: auto; }
+.pp-head img { object-fit: contain; }
+.dark .pp-head img { filter: invert(1); }
+main { max-width: 1100px; margin: auto; padding: 20px; }
+.pp-crumb { font-size: 13px; color: var(--text-secondary); margin-bottom: 14px; }
+h1 { color: var(--text-heading); font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; margin-bottom: 10px; }
+h2 { color: var(--text-heading); font-size: 1.15rem; margin: 28px 0 10px; }
+.pp-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+.pp-list { list-style: none; columns: 300px; column-gap: 28px; }
+.pp-list li { break-inside: avoid; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 15px; }
+.pp-list small { display: block; color: var(--text-secondary); font-size: 13px; }
+.pp-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.pp-links a { border: 1px solid var(--border); background: var(--bg-card); color: var(--text); border-radius: 50px; padding: 8px 16px; font-size: 14px; }
+.pp-foot { text-align: center; color: var(--text-secondary); font-size: 13px; padding: 28px 20px; }

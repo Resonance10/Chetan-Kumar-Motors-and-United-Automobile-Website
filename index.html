@@ -6,11 +6,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chetan Kumar Motors & United Automobile — Kuhi, Nagpur</title>
   <meta name="description"
-    content="Genuine spare parts for cars, tractors, JCBs, farm equipment and 2-wheelers in Kuhi, Nagpur. Chetan Kumar Motors and United Automobile — trusted since 1997, 12,000+ parts in stock.">
+    content="Genuine spare parts for cars, tractors, JCBs, farm equipment and 2-wheelers in Kuhi, Nagpur. Chetan Kumar Motors and United Automobile — trusted since 1997, 11,500+ parts in stock.">
   <meta property="og:title" content="Chetan Kumar Motors & United Automobile — Kuhi, Nagpur">
   <meta property="og:description"
     content="Genuine spare parts for cars, tractors, JCBs, farm equipment and 2-wheelers in Kuhi, Nagpur. Trusted since 1997.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/">
+  <meta property="og:image" content="https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="preload" as="image" href="assets/hero-bg.webp" type="image/webp">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -61,7 +69,7 @@
       --nav-border: rgba(255, 255, 255, 0.06);
       --hero-bg: #0a0a0a;
       --hero-grid: rgba(255, 255, 255, 0.02);
-      --hero-bg-image: url('hero-bg.png');
+      --hero-bg-image: url('assets/hero-bg.webp');
       --hero-bg-opacity: 0.15;
       --section-alt-bg: #0f0f0f;
       --footer-bg: #050505;
@@ -629,7 +637,7 @@
     }
 
     .nav-contact-btn {
-      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      background: var(--btn-grad);
       color: #fff !important;
       padding: 9px 22px !important;
       font-weight: 600 !important;
@@ -1615,7 +1623,7 @@
     }
 
     .div-toggle-wrap.ck .div-toggle-slider {
-      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      background: var(--btn-grad);
       left: 4px
     }
 
@@ -1999,7 +2007,7 @@
       border-radius: 50px;
       font-size: 11px;
       font-weight: 600;
-      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      background: var(--btn-grad);
       color: #fff;
       border: none;
       cursor: none;
@@ -2502,7 +2510,7 @@
     }
 
     .form-submit {
-      background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+      background: var(--btn-grad);
       color: #fff;
       border: none;
       padding: 14px 28px;
@@ -3468,30 +3476,32 @@
       100% { background-position: 0% 50%; }
     }
   </style>
+  <link rel="stylesheet" href="assets/site.css?v=20261222">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoPartsStore",
+    "name": "Chetan Kumar Motors & United Automobile",
+    "url": "https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/",
+    "logo": "https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/favicon-192.png",
+    "image": "https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/assets/hero-bg.webp",
+    "description": "Spare parts for cars, tractors, JCB, farm equipment, tyres and 2-wheelers in Kuhi, Nagpur. Serving since 1997.",
+    "foundingDate": "1997",
+    "telephone": "+91-9922324409",
+    "address": { "@type": "PostalAddress", "addressLocality": "Kuhi", "addressRegion": "Maharashtra", "postalCode": "441202", "addressCountry": "IN" },
+    "areaServed": ["Kuhi", "Nagpur"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "20:00" }
+    ],
+    "department": [
+      { "@type": "AutoPartsStore", "name": "Chetan Kumar Motors", "telephone": "+91-9922324409", "description": "Car, tractor, JCB, farm implement and tyre parts" },
+      { "@type": "AutoPartsStore", "name": "United Automobile", "telephone": "+91-7350912187", "description": "2-wheeler spare parts and accessories" }
+    ]
+  }
+  </script>
 </head>
 
 <body>
-
-  <div class="page-loader" id="pageLoader">
-    <div class="loader-panel loader-panel-left"></div>
-    <div class="loader-panel loader-panel-right"></div>
-    <div class="loader-content">
-      <div class="loader-logo">
-        CHETAN KUMAR MOTORS
-        <span>&amp; UNITED AUTOMOBILE</span>
-      </div>
-      <div class="loader-gears">
-        <i class="fas fa-cog gear-orange"></i>
-        <i class="fas fa-cog gear-blue"></i>
-      </div>
-      <div class="loader-progress-wrap">
-        <div class="loader-bar">
-          <div class="loader-bar-inner" id="loaderBarInner"></div>
-        </div>
-        <div class="loader-percent" id="loaderPercent">0%</div>
-      </div>
-    </div>
-  </div>
 
   <div class="lang-modal-overlay" id="langModal">
     <div class="lang-modal">
@@ -3515,11 +3525,6 @@
     </div>
   </div>
 
-  <div class="noise-overlay" id="noiseOverlay"><canvas id="noiseCanvas"></canvas></div>
-
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
   <div class="progress-bar" id="progressBar"></div>
   <div class="toast-container" id="toastContainer"></div>
 
@@ -3537,18 +3542,18 @@
       <div class="div-dropdown" id="divDropdown">
         <button class="div-dropdown-btn" onclick="toggleDivisionMenu()" aria-label="Choose a division"
           aria-haspopup="true">
-          <i class="fas fa-building"></i> Division <i class="fas fa-chevron-down" style="font-size:9px;"></i>
+          <i class="fas fa-building"></i> <span data-si="navDivision">Division</span> <i class="fas fa-chevron-down" style="font-size:9px;"></i>
         </button>
         <div class="div-dropdown-menu">
-          <a href="#" class="dd-active" data-div="ck" onclick="switchDivision('ck')"><i class="fas fa-truck"></i> Chetan
+          <a href="products.html#div=ck" data-div="ck"><i class="fas fa-truck"></i> Chetan
             Kumar Motors</a>
-          <a href="#" data-div="ua" onclick="switchDivision('ua')"><i class="fas fa-motorcycle"></i> United
+          <a href="products.html#div=ua" data-div="ua"><i class="fas fa-motorcycle"></i> United
             Automobile</a>
         </div>
       </div>
-      <a href="#hero" class="active" data-section="hero"><i class="fas fa-home"></i> Home</a>
-      <a href="#featured" data-section="featured">Featured</a>
-      <a href="#categories" data-section="categories">Categories</a>
+      <a href="#hero" class="active" data-section="hero"><i class="fas fa-home"></i> <span data-si="navHome">Home</span></a>
+      <a href="#featured" data-section="featured" data-si="navFeatured">Featured</a>
+      <a href="#categories" data-section="categories" data-si="navCats">Categories</a>
       <button class="theme-btn" onclick="toggleTheme()" id="themeBtn" title="Toggle theme"
         aria-label="Toggle dark/light theme"><i class="fas fa-sun"></i></button>
       <div class="lang-dropdown" id="langDropdown">
@@ -3557,12 +3562,12 @@
             style="font-size:9px;"></i>
         </button>
         <div class="lang-dropdown-menu">
-          <a href="#" class="lang-active" data-lang="en" onclick="switchLang('en')"><span>English</span></a>
-          <a href="#" data-lang="hi" onclick="switchLang('hi')"><span>हिन्दी</span></a>
-          <a href="#" data-lang="mr" onclick="switchLang('mr')"><span>मराठी</span></a>
+          <a href="#" class="lang-active" data-lang="en" onclick="switchLang('en');return false"><span>English</span></a>
+          <a href="#" data-lang="hi" onclick="switchLang('hi');return false"><span>हिन्दी</span></a>
+          <a href="#" data-lang="mr" onclick="switchLang('mr');return false"><span>मराठी</span></a>
         </div>
       </div>
-      <a href="#contact" class="nav-contact-btn"><i class="fas fa-phone-alt"></i> Contact</a>
+      <a href="#contact" class="nav-contact-btn"><i class="fas fa-phone-alt"></i> <span data-si="navContact">Contact</span></a>
     </div>
     <button class="hamburger" id="hamburger" onclick="toggleMobile()" aria-label="Toggle menu">
       <span></span><span></span><span></span>
@@ -3571,16 +3576,16 @@
 
   <div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#" onclick="switchDivision('ck')"><i class="fas fa-truck"></i> Chetan Kumar Motors</a>
-    <a href="#" onclick="switchDivision('ua')"><i class="fas fa-motorcycle"></i> United Automobile</a>
+    <a href="products.html#div=ck"><i class="fas fa-truck"></i> Chetan Kumar Motors</a>
+    <a href="products.html#div=ua"><i class="fas fa-motorcycle"></i> United Automobile</a>
     <a href="#hero"><i class="fas fa-home"></i> Home</a>
     <a href="#featured"><i class="fas fa-star"></i> Featured Parts</a>
     <a href="#categories"><i class="fas fa-th-large"></i> Categories</a>
     <a href="products.html"><i class="fas fa-cogs"></i> All Parts</a>
     <a href="#contact"><i class="fas fa-phone-alt"></i> Contact</a>
-    <a href="#" onclick="toggleTheme()" style="color:var(--orange);"><i class="fas fa-circle-half-stroke"></i> Toggle
+    <a href="#" onclick="toggleTheme();return false" style="color:var(--orange);"><i class="fas fa-circle-half-stroke"></i> Toggle
       Theme</a>
-    <a href="#" onclick="document.getElementById('langModal').classList.add('show');toggleMobile()"
+    <a href="#" onclick="document.getElementById('langModal').classList.add('show');toggleMobile();return false"
       style="color:var(--blue);"><i class="fas fa-globe"></i> <span id="mobileLangLabel">Language: English</span></a>
   </div>
 
@@ -3607,7 +3612,6 @@
       <i class="fas fa-bolt floating-part"></i>
       <i class="fas fa-key floating-part"></i>
       <i class="fas fa-car-battery floating-part"></i>
-      <i class="fas fa-engine floating-part"></i>
     </div>
     <div class="container">
       <div class="hero-grid">
@@ -3615,9 +3619,24 @@
           <div class="hero-tagline" id="heroTagline"><i class="fas fa-bolt"></i> Trusted since 1997 &middot; Kuhi,
             Nagpur</div>
           <h1 id="heroTitle"><span class="grad-text">Genuine Auto Parts</span><br>For Every Vehicle</h1>
-          <p class="subtitle" id="heroSubtitle">12,000+ spare parts for cars, tractors, JCBs, farm equipment &
+          <p class="subtitle" id="heroSubtitle">11,500+ spare parts for cars, tractors, JCBs, farm equipment &
             2-wheelers. <strong>Chetan Kumar Motors</strong> &amp; <strong>United Automobile</strong> — two expert
             divisions under one roof.</p>
+          <form class="hero-search" role="search" onsubmit="heroSearch(event)">
+            <input type="search" id="heroSearchInput" enterkeyhint="search" autocomplete="off" aria-label="Search parts"
+              data-si-ph="heroSearchPh" placeholder="Search part or vehicle, e.g. Splendor clutch plate">
+            <button type="submit" aria-label="Search"><i class="fas fa-magnifying-glass"></i> <span data-si="heroSearchBtn">Search</span></button>
+          </form>
+          <div class="hero-quick"><span data-si="heroPopular">Popular:</span>
+            <a href="products.html#model=Splendor%20(all)">Splendor</a>
+            <a href="products.html#model=Activa">Activa</a>
+            <a href="products.html#model=Bolero">Bolero</a>
+            <a href="products.html#model=Swaraj">Swaraj</a>
+            <a href="products.html#model=Sonalika">Sonalika</a>
+            <a href="products.html#q=bearing">Bearing</a>
+            <a href="products.html#q=bendix">Bendix</a>
+          </div>
+          <div class="hero-status-row"><span data-open-status></span></div>
           <div class="hero-vehicles" id="heroVehicles">
             <span><i class="fas fa-car"></i> Cars</span>
             <span><i class="fas fa-tractor"></i> Tractors</span>
@@ -3649,11 +3668,11 @@
     <div class="marquee-track">
       <span class="marquee-item">GENUINE PARTS</span><span class="marquee-dot">&middot;</span>
       <span class="marquee-item">TRUSTED since 1997</span><span class="marquee-dot">&middot;</span>
-      <span class="marquee-item">12000+ PARTS</span><span class="marquee-dot">&middot;</span>
+      <span class="marquee-item">11500+ PARTS</span><span class="marquee-dot">&middot;</span>
       <span class="marquee-item">KUHI NAGPUR</span><span class="marquee-dot">&middot;</span>
       <span class="marquee-item">GENUINE PARTS</span><span class="marquee-dot">&middot;</span>
       <span class="marquee-item">TRUSTED since 1997</span><span class="marquee-dot">&middot;</span>
-      <span class="marquee-item">12000+ PARTS</span><span class="marquee-dot">&middot;</span>
+      <span class="marquee-item">11500+ PARTS</span><span class="marquee-dot">&middot;</span>
       <span class="marquee-item">KUHI NAGPUR</span><span class="marquee-dot">&middot;</span>
     </div>
   </section>
@@ -3694,9 +3713,8 @@
     <div class="container">
       <div class="reveal">
         <div class="section-label"><i class="fas fa-star"></i> Featured Parts</div>
-        <h2 class="section-title">Popular This Week</h2>
-        <p class="section-desc">Top-selling parts across both divisions — trusted by mechanics and vehicle owners alike.
-        </p>
+        <h2 class="section-title">Commonly Asked For</h2>
+        <p class="section-desc">Parts customers ask us for often. Tap one to check availability on WhatsApp.</p>
       </div>
       <div class="carousel-wrap reveal">
         <div class="carousel-track" id="featuredTrack"></div>
@@ -3716,7 +3734,6 @@
       <i class="fas fa-bolt fp"></i>
       <i class="fas fa-key fp"></i>
       <i class="fas fa-car-battery fp"></i>
-      <i class="fas fa-engine fp"></i>
     </div>
     <div class="container">
       <div class="reveal">
@@ -3724,26 +3741,54 @@
         <h2 class="section-title">Built on Trust &amp; Experience</h2>
       </div>
       <div class="stats-grid reveal-stagger">
-        <div class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+        <div class="stat-card">
           <i class="fas fa-calendar-alt"></i>
           <div class="stat-num" data-target="29">0</div>
           <div class="stat-label">Years of Service</div>
         </div>
-        <div class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+        <div class="stat-card">
           <i class="fas fa-cogs"></i>
-          <div class="stat-num" data-target="12000">0</div>
-          <div class="stat-label">Parts in Stock</div>
+          <div class="stat-num" data-target="11500">0</div>
+          <div class="stat-label">Parts in Catalogue</div>
         </div>
-        <div class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+        <div class="stat-card">
           <i class="fas fa-certificate"></i>
           <div class="stat-num" data-target="100">0</div>
           <div class="stat-label">Genuine Parts</div>
         </div>
-        <div class="stat-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+        <div class="stat-card">
           <i class="fas fa-building"></i>
           <div class="stat-num" data-target="2">0</div>
           <div class="stat-label">Expert Divisions</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS / TRUST ===== -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-label"><i class="fas fa-route"></i> <span data-si="howLabel">How it works</span></div>
+        <h2 class="section-title"><span data-si="howTitle">Get the right part in 3 steps</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card"><span class="step-n">1</span><i class="fas fa-magnifying-glass"></i><h4 data-si="step1T">Search or send a photo</h4><p data-si="step1D">Find the part by name or vehicle model, or send us a photo of the old part on WhatsApp.</p></div>
+        <div class="step-card"><span class="step-n">2</span><i class="fab fa-whatsapp"></i><h4 data-si="step2T">We confirm on WhatsApp</h4><p data-si="step2D">We check the exact fitment for your vehicle and reply with availability and price.</p></div>
+        <div class="step-card"><span class="step-n">3</span><i class="fas fa-store"></i><h4 data-si="step3T">Collect from our shop</h4><p data-si="step3D">Pick it up at our Kuhi shop. We keep it ready for you, so there is no waiting.</p></div>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item"><i class="fas fa-calendar-check"></i><div><strong data-si="tr1T">Since 1997</strong><span data-si="tr1D">29 years serving Kuhi & Nagpur</span></div></div>
+        <div class="trust-item"><i class="fas fa-screwdriver-wrench"></i><div><strong data-si="tr2T">Right fitment</strong><span data-si="tr2D">We match parts to your exact model</span></div></div>
+        <div class="trust-item"><i class="fas fa-certificate"></i><div><strong data-si="tr3T">Genuine brands</strong><span data-si="tr3D">Bosch, Uno Minda, MRF, CEAT and more</span></div></div>
+        <div class="trust-item"><i class="fas fa-people-group"></i><div><strong data-si="tr4T">Two specialists</strong><span data-si="tr4D">4-wheeler/farm and 2-wheeler experts</span></div></div>
+      </div>
+      <div class="reviews-cta">
+        <a data-reviews-link href="#" target="_blank" rel="noopener"><span class="stars">★★★★★</span> <span data-si="reviewsBtn">Read & write Google reviews</span></a>
+      </div>
+      <div data-market-wrap hidden>
+        <p class="section-desc" style="margin:0 0 10px" data-si="marketDesc">Prefer home delivery anywhere in India? Buy selected parts from our online stores:</p>
+        <div data-market-links></div>
       </div>
     </div>
   </section>
@@ -3758,11 +3803,11 @@
       <div class="brand-strip" id="brandStrip">
         <!-- Set 1 -->
         <div class="brand-item"><img
-            src="https://upload.wikimedia.org/wikipedia/commons/3/35/Madras_Rubber_Factory_Logo.svg" alt="MRF Logo"
+            src="assets/brands/mrf.svg" alt="MRF Logo"
             loading="lazy"><span>MRF</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Balkrishna_Tyres_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/bkt.svg"
             alt="BKT Logo" loading="lazy"><span>BKT</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/CEAT_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/ceat.svg"
             alt="CEAT Logo" loading="lazy"><span>CEAT</span></div>
         <div class="brand-item">
           <svg viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:32px;">
@@ -3772,24 +3817,26 @@
           </svg>
           <span>Amaron</span>
         </div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Bosch-logo.svg"
+        <div class="brand-item"><img src="assets/brands/bosch.svg"
             alt="Bosch Logo" loading="lazy"><span>Bosch</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Hero_MotoCorp_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/hero.svg"
             alt="Hero Logo" loading="lazy"><span>Hero</span></div>
-        <div class="brand-item"><img src="https://www.unominda.com/images/logo.png" alt="Uno Minda Logo"
+        <div class="brand-item"><img src="assets/brands/unominda.png" alt="Uno Minda Logo"
             loading="lazy"><span>Uno Minda</span></div>
-        <div class="brand-item"><img src="https://www.veedolindia.com/themes/veedol/images/logo.png" alt="Veedol Logo"
+        <div class="brand-item"><img src="assets/brands/veedol.png" alt="Veedol Logo"
             loading="lazy"><span>Veedol</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Castrol_logo.svg"
-            alt="Castrol Logo" loading="lazy"><span>Castrol</span></div>
+        <div class="brand-item">
+          <svg viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:32px;" role="img" aria-label="Castrol">
+            <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" font-family="'Arial Black', sans-serif" font-weight="900" font-size="22" fill="#009a44">Castrol</text>
+          </svg><span>Castrol</span></div>
 
         <!-- Set 2 (Duplicate for infinite loop) -->
         <div class="brand-item"><img
-            src="https://upload.wikimedia.org/wikipedia/commons/3/35/Madras_Rubber_Factory_Logo.svg" alt="MRF Logo"
+            src="assets/brands/mrf.svg" alt="MRF Logo"
             loading="lazy"><span>MRF</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Balkrishna_Tyres_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/bkt.svg"
             alt="BKT Logo" loading="lazy"><span>BKT</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/CEAT_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/ceat.svg"
             alt="CEAT Logo" loading="lazy"><span>CEAT</span></div>
         <div class="brand-item">
           <svg viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:32px;">
@@ -3799,16 +3846,18 @@
           </svg>
           <span>Amaron</span>
         </div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/1/16/Bosch-logo.svg"
+        <div class="brand-item"><img src="assets/brands/bosch.svg"
             alt="Bosch Logo" loading="lazy"><span>Bosch</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Hero_MotoCorp_Logo.svg"
+        <div class="brand-item"><img src="assets/brands/hero.svg"
             alt="Hero Logo" loading="lazy"><span>Hero</span></div>
-        <div class="brand-item"><img src="https://www.unominda.com/images/logo.png" alt="Uno Minda Logo"
+        <div class="brand-item"><img src="assets/brands/unominda.png" alt="Uno Minda Logo"
             loading="lazy"><span>Uno Minda</span></div>
-        <div class="brand-item"><img src="https://www.veedolindia.com/themes/veedol/images/logo.png" alt="Veedol Logo"
+        <div class="brand-item"><img src="assets/brands/veedol.png" alt="Veedol Logo"
             loading="lazy"><span>Veedol</span></div>
-        <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Castrol_logo.svg"
-            alt="Castrol Logo" loading="lazy"><span>Castrol</span></div>
+        <div class="brand-item">
+          <svg viewBox="0 0 150 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:32px;" role="img" aria-label="Castrol">
+            <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle" font-family="'Arial Black', sans-serif" font-weight="900" font-size="22" fill="#009a44">Castrol</text>
+          </svg><span>Castrol</span></div>
       </div>
     </div>
   </section>
@@ -3857,6 +3906,7 @@
             <div>
               <h4>Working Hours</h4>
               <p>Mon – Fri: 8:30 AM – 8 PM<br>Saturday: Closed<br>Sunday: 8:30 AM – 8 PM</p>
+              <p style="margin-top:6px"><span data-open-status></span></p>
             </div>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
@@ -3864,14 +3914,13 @@
               class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp Bandu Wanjari</a>
             <a href="https://wa.me/917350912187?text=Hi%2C%20I%20need%20auto%20parts" target="_blank"
               class="whatsapp-btn"
-              style="background:linear-gradient(135deg,#2196F3,#1976D2);box-shadow:0 2px 12px rgba(33,150,243,0.2)"><i
+              style="background:linear-gradient(135deg,#1565c0,#0d4f9e);box-shadow:0 2px 12px rgba(33,150,243,0.2)"><i
                 class="fab fa-whatsapp"></i> WhatsApp Saurabh Wanjari</a>
           </div>
           <div class="map-embed-wrap">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.5!2d79.0!3d21.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDAwJzAwLjAiTiA3OcKwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+            <iframe title="Shop location on Google Maps" src="https://www.google.com/maps?q=Chetan+Kumar+Motors+Kuhi+Nagpur&output=embed"
               allowfullscreen="" loading="lazy"></iframe>
-            <a href="https://www.google.com/maps/search/Chetan+Kumar+Motors+United+Automobile+Kuhi+Nagpur"
+            <a href="https://www.google.com/maps/search/?api=1&query=Chetan+Kumar+Motors+United+Automobile+Kuhi+Nagpur"
               target="_blank" class="map-directions-btn"><i class="fas fa-directions"></i> Get Directions</a>
           </div>
         </div>
@@ -3879,15 +3928,15 @@
           <h3>Send an Enquiry</h3>
           <form onsubmit="submitEnquiry(event)">
             <div class="form-group">
-              <input type="text" id="enqName" placeholder="Your Name" required>
+              <input type="text" id="enqName" placeholder="Your Name" autocomplete="name" aria-label="Your name" required>
               <i class="fas fa-user fi"></i>
             </div>
             <div class="form-group">
-              <input type="tel" id="enqPhone" placeholder="Phone Number" required>
+              <input type="tel" id="enqPhone" placeholder="Phone Number" autocomplete="tel" inputmode="tel" pattern="[0-9+ ]{10,14}" aria-label="Phone number" required>
               <i class="fas fa-phone fi"></i>
             </div>
             <div class="form-group">
-              <select id="enqDivision" required>
+              <select id="enqDivision" aria-label="Division" required>
                 <option value="">Select Division</option>
                 <option value="ck">Chetan Kumar Motors (4-Wheeler/Tractor/JCB)</option>
                 <option value="ua">United Automobile (2-Wheeler)</option>
@@ -3895,11 +3944,11 @@
               <i class="fas fa-building fi"></i>
             </div>
             <div class="form-group">
-              <input type="text" id="enqPart" placeholder="Part Name / Vehicle Model" required>
+              <input type="text" id="enqPart" placeholder="Part Name / Vehicle Model" aria-label="Part name and vehicle model" required>
               <i class="fas fa-cogs fi"></i>
             </div>
             <div class="form-group">
-              <textarea id="enqDetails" placeholder="Additional Details (optional)"></textarea>
+              <textarea id="enqDetails" aria-label="Additional details" placeholder="Additional Details (optional)"></textarea>
               <i class="fas fa-comment fi"></i>
             </div>
             <button type="submit" class="form-submit" style="width:100%" aria-label="Send enquiry via WhatsApp"><i
@@ -3923,9 +3972,6 @@
           <p>Your trusted auto parts destination in Kuhi, Nagpur. Serving the automotive community with genuine spare
             parts since 1997.</p>
           <div class="footer-social">
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
             <a href="https://wa.me/919922324409" target="_blank" aria-label="WhatsApp"><i
                 class="fab fa-whatsapp"></i></a>
           </div>
@@ -3937,11 +3983,12 @@
           <a href="#categories">Categories</a>
           <a href="#contact">Contact</a>
           <a href="products.html">All Parts</a>
+          <a href="parts/index.html" data-si="ftVehicles">Parts by vehicle</a>
         </div>
         <div class="footer-col">
           <h4>Divisions</h4>
-          <a href="#">Chetan Kumar Motors</a>
-          <a href="#">United Automobile</a>
+          <a href="products.html#div=ck">Chetan Kumar Motors</a>
+          <a href="products.html#div=ua">United Automobile</a>
           <a style="color:var(--text-muted);font-size:11px;">Bandu: 9922324409</a>
           <a style="color:var(--text-muted);font-size:11px;">Saurabh: 7350912187</a>
         </div>
@@ -3970,11 +4017,14 @@
 
   <script>
     const T = {
-      en: { lang: 'en', heroTagline: 'Trusted since 1997 · Kuhi, Nagpur', heroTitleGrad: 'Genuine Auto Parts', heroTitleRest: 'For Every Vehicle', heroSubtitle: '12,000+ spare parts for cars, tractors, JCBs, farm equipment & 2-wheelers. <strong>Chetan Kumar Motors</strong> &amp; <strong>United Automobile</strong> — two expert divisions under one roof.', heroCtaBrowse: 'Browse Parts', heroCtaContact: 'Contact Us', marquee1: 'GENUINE PARTS', marquee2: 'TRUSTED since 1997', marquee3: '12000+ PARTS', marquee4: 'KUHI NAGPUR', divLabel: 'Our Divisions', divTitle: 'Two Expert Divisions, One Trusted Name', divDesc: 'Specialized teams for 4-wheeler/tractor/farm parts and 2-wheeler parts — serving Kuhi & greater Nagpur since 1997.', divToggleCK: '4-Wheeler & Farm', divToggleUA: '2-Wheeler', catLabel: 'Browse by Category', catTitle: 'What Are You Looking For?', catDesc: 'From car brake shoes to tractor PTO shafts — find the right part for your vehicle.', catAll: 'All Parts', catCar: 'Car Parts', catTractor: 'Tractor Parts', catFarm: 'Farm Implements', catTyres: 'Tyres', catJCB: 'JCB Parts', cat2Wheeler: '2-Wheeler Parts', featLabel: 'Featured Parts', featTitle: 'Popular This Week', featDesc: 'Top-selling parts across both divisions — trusted by mechanics and vehicle owners alike.', featEnquire: 'Enquire', statsLabel: 'Our Numbers', statsTitle: 'Built on Trust & Experience', statYears: 'Years of Service', statParts: 'Parts in Stock', statGenuine: 'Genuine Parts', statDivisions: 'Expert Divisions', brandLabel: 'Trusted Brands', brandTitle: 'We Stock Leading Brands', contactLabel: 'Get In Touch', contactTitle: 'Need a Part? Contact Us', contactDesc: "Can't find what you need? Call or WhatsApp — we'll source it for you.", contactInfoTitle: 'Contact Information', contactLocation: 'Location', contactLocationText: 'Kuhi, Nagpur, Maharashtra, India', contactCKM: 'Chetan Kumar Motors ', contactUA: 'United Automobile ', contactHours: 'Working Hours', contactHoursText: 'Mon – Fri: 8:30 AM – 8 PM<br>Saturday: Closed<br>Sunday: 8:30 AM – 8 PM', contactWhatsApp: 'WhatsApp Bandu Wanjari', contactDirections: 'Get Directions', contactFormTitle: 'Send an Enquiry', contactFormName: 'Your Name', contactFormPhone: 'Phone Number', contactFormDiv: 'Select Division', contactFormDivCK: 'Chetan Kumar Motors (4-Wheeler/Tractor/JCB)', contactFormDivUA: 'United Automobile (2-Wheeler)', contactFormPart: 'Part Name / Vehicle Model', contactFormDetails: 'Additional Details (optional)', contactFormSubmit: 'Send Enquiry', footerDesc: 'Your trusted auto parts destination in Kuhi, Nagpur. Serving the automotive community with genuine spare parts since 1997.', footerQuickLinks: 'Quick Links', footerLinkHome: 'Home', footerLinkFeatured: 'Featured Parts', footerLinkCategories: 'Categories', footerLinkContact: 'Contact', footerLinkAllParts: 'All Parts', footerDivisions: 'Divisions', footerHours: 'Hours', footerHoursMF: 'Mon – Fri: 8:30 AM – 8 PM', footerHoursSat: 'Saturday: Closed', footerHoursSun: 'Sunday: 8:30 AM – 8 PM', mobileHome: 'Home', mobileFeatured: 'Featured Parts', mobileCategories: 'Categories', mobileContact: 'Contact', mobileTheme: 'Toggle Theme', mobileLang: 'Language: English', toastMsg: 'Enquiry sent successfully! We will get back to you shortly.', footerRights: 'All rights reserved.', mobileAllParts: 'All Parts' },
-      hi: { lang: 'hi', heroTagline: 'विश्वासनीय सन 1997 से · कुही, नागपुर', heroTitleGrad: 'असली ऑटो पार्ट्स', heroTitleRest: 'हर वाहन के लिए', heroSubtitle: 'कार, ट्रैक्टर, जेसीबी, कृषि उपकरण और 2-व्हीलर के लिए 12,000+ स्पेयर पार्ट्स। <strong>चेतन कुमार मोटर्स</strong> और <strong>यूनाइटेड ऑटोमोबाइल</strong> — एक छत के नीचे दो विशेषज्ञ विभाग।', heroCtaBrowse: 'पार्ट्स देखें', heroCtaContact: 'संपर्क करें', marquee1: 'असली पार्ट्स', marquee2: 'विश्वासनीय सन 1997 से', marquee3: '12000+ पार्ट्स', marquee4: 'कुही नागपुर', divLabel: 'हमारे विभाग', divTitle: 'दो विशेषज्ञ विभाग, एक विश्वसनीय नाम', divDesc: '4-व्हीलर/ट्रैक्टर/कृषि पार्ट्स और 2-व्हीलर पार्ट्स के लिए विशेष टीमें — 1997 से कुही और महानगर नागपुर की सेवा।', divToggleCK: '4-व्हीलर और कृषि', divToggleUA: '2-व्हीलर', catLabel: 'श्रेणी के अनुसार ब्राउज़ करें', catTitle: 'आप क्या ढूंढ रहे हैं?', catDesc: 'कार ब्रेक शू से ट्रैक्टर पीटीओ शाफ्ट तक — अपने वाहन के लिए सही पार्ट खोजें।', catAll: 'सभी पार्ट्स', catCar: 'कार पार्ट्स', catTractor: 'ट्रैक्टर पार्ट्स', catFarm: 'कृषि उपकरण', catTyres: 'टायर', catJCB: 'जेसीबी पार्ट्स', cat2Wheeler: '2-व्हीलर पार्ट्स', featLabel: 'विशेष पार्ट्स', featTitle: 'इस सप्ताह लोकप्रिय', featDesc: 'दोनों विभागों में सर्वाधिक बिकने वाले पार्ट्स — मैकेनिक और वाहन मालिकों द्वारा विश्वसनीय।', featEnquire: 'पूछताछ करें', statsLabel: 'हमारे आंकड़े', statsTitle: 'विश्वास और अनुभव पर निर्मित', statYears: 'सेवा के वर्ष', statParts: 'स्टॉक में पार्ट्स', statGenuine: 'असली पार्ट्स', statDivisions: 'विशेषज्ञ विभाग', brandLabel: 'विश्वसनीय ब्रांड', brandTitle: 'हम प्रमुख ब्रांड रखते हैं', contactLabel: 'संपर्क करें', contactTitle: 'पार्ट चाहिए? संपर्क करें', contactDesc: 'जो चाहिए वो नहीं मिल रहा? कॉल या व्हाट्सएप करें — हम ढूंढ कर देंगे।', contactInfoTitle: 'संपर्क जानकारी', contactLocation: 'स्थान', contactLocationText: 'कुही, नागपुर, महाराष्ट्र, भारत', contactCKM: 'चेतन कुमार मोटर्स (4-व्हीलर)', contactUA: 'यूनाइटेड ऑटोमोबाइल (2-व्हीलर)', contactHours: 'कार्य समय', contactHoursText: 'सोम – शुक्र: सुबह 8:30 – रात 8 बजे<br>शनिवार: बंद<br>रविवार: सुबह 8:30 – रात 8 बजे', contactWhatsApp: 'व्हाट्सएप बंदू वांजरी', contactDirections: 'दिशा प्राप्त करें', contactFormTitle: 'पूछताछ भेजें', contactFormName: 'आपका नाम', contactFormPhone: 'फ़ोन नंबर', contactFormDiv: 'विभाग चुनें', contactFormDivCK: 'चेतन कुमार मोटर्स (4-व्हीलर/ट्रैक्टर/जेसीबी)', contactFormDivUA: 'यूनाइटेड ऑटोमोबाइल (2-व्हीलर)', contactFormPart: 'पार्ट का नाम / वाहन मॉडल', contactFormDetails: 'अतिरिक्त विवरण (वैकल्पिक)', contactFormSubmit: 'पूछताछ भेजें', footerDesc: 'कुही, नागपुर में आपका विश्वसनीय ऑटो पार्ट्स गंतव्य। 1997 से असली स्पेयर पार्ट्स के साथ ऑटोमोटिव समुदाय की सेवा।', footerQuickLinks: 'त्वरित लिंक', footerLinkHome: 'होम', footerLinkFeatured: 'विशेष पार्ट्स', footerLinkCategories: 'श्रेणियाँ', footerLinkContact: 'संपर्क', footerLinkAllParts: 'सभी पार्ट्स', footerDivisions: 'विभाग', footerHours: 'समय', footerHoursMF: 'सोम – शुक्र: सुबह 8:30 – रात 8 बजे', footerHoursSat: 'शनिवार: बंद', footerHoursSun: 'रविवार: सुबह 8:30 – रात 8 बजे', mobileHome: 'होम', mobileFeatured: 'विशेष पार्ट्स', mobileCategories: 'श्रेणियाँ', mobileContact: 'संपर्क', mobileTheme: 'थीम बदलें', mobileLang: 'भाषा: हिन्दी', toastMsg: 'पूछताछ सफलतापूर्वक भेजी गई!', footerRights: 'सर्वाधिकार सुरक्षित.', mobileAllParts: 'सभी पार्ट्स' },
-      mr: { lang: 'mr', heroTagline: 'विश्वासार्ह तेथे 1997 पासून · कुही, नागपूर', heroTitleGrad: 'अस्सल ऑटो पार्ट्स', heroTitleRest: 'प्रत्येक वाहनासाठी', heroSubtitle: 'कार, ट्रॅक्टर, जेसीबी, शेती उपकरणे आणि 2-व्हीलरसाठी 12,000+ स्पेयर पार्ट्स। <strong>चेतन कुमार मोटर्स</strong> आणि <strong>युनायटेड ऑटोमोबाइल</strong> — एका छतखाली दोन तज्ज्ञ विभाग.', heroCtaBrowse: 'पार्ट्स पहा', heroCtaContact: 'संपर्क करा', marquee1: 'अस्सल पार्ट्स', marquee2: 'विश्वासार्ह तेथे 1997 पासून', marquee3: '12000+ पार्ट्स', marquee4: 'कुही नागपूर', divLabel: 'आमचे विभाग', divTitle: 'दोन तज्ज्ञ विभाग, एक विश्वासार्ह नाव', divDesc: '4-व्हीलर/ट्रॅक्टर/शेती पार्ट्स आणि 2-व्हीलर पार्ट्ससाठी विशेष टीम — 1997 पासून कुही आणि महानगर नागपूरची सेवा.', divToggleCK: '4-व्हीलर आणि शेती', divToggleUA: '2-व्हीलर', catLabel: 'वर्गानुसार ब्राउज़ करा', catTitle: 'तुम्हाला काय हवे आहे?', catDesc: 'कार ब्रेक शूपासून ट्रॅक्टर पीटीओ शाफ्टपर्यंत — तुमच्या वाहनासाठी योग्य पार्ट शोधा.', catAll: 'सर्व पार्ट्स', catCar: 'कार पार्ट्स', catTractor: 'ट्रॅक्टर पार्ट्स', catFarm: 'शेती उपकरणे', catTyres: 'टायर', catJCB: 'जेसीबी पार्ट्स', cat2Wheeler: '2-व्हीलर पार्ट्स', featLabel: 'विशेष पार्ट्स', featTitle: 'या आठवड्यात लोकप्रिय', featDesc: 'दोन्ही विभागांतील सर्वाधिक विक्री होणारे पार्ट्स — मेकॅनिक आणि वाहन मालकांद्वारे विश्वासार्ह.', featEnquire: 'चौकशी करा', statsLabel: 'आमची संख्या', statsTitle: 'विश्वास आणि अनुभवावर बांधलेले', statYears: 'सेवेचे वर्षे', statParts: 'स्टॉकमधील पार्ट्स', statGenuine: 'अस्सल पार्ट्स', statDivisions: 'तज्ज्ञ विभाग', brandLabel: 'विश्वासार्ह ब्रँड', brandTitle: 'आम्ही प्रमुख ब्रँड ठेवतो', contactLabel: 'संपर्क करा', contactTitle: 'पार्ट हवा आहे? संपर्क करा', contactDesc: 'जे हवे ते मिळत नाही? कॉल किंवा व्हॉट्सअॅप करा — आम्ही शोधून देऊ.', contactInfoTitle: 'संपर्क माहिती', contactLocation: 'स्थान', contactLocationText: 'कुही, नागपूर, महाराष्ट्र, भारत', contactCKM: 'चेतन कुमार मोटर्स (4-व्हीलर)', contactUA: 'युनायटेड ऑटोमोबाइल (2-व्हीलर)', contactHours: 'कार्य समय', contactHoursText: 'सोम – शुक्र: सकाळी 8:30 – रात्री 8<br>शनिवार: बंद<br>रविवार: सकाळी 8:30 – रात्री 8', contactWhatsApp: 'व्हॉट्सअॅप बंदू वांजरी', contactDirections: 'दिशा मिळवा', contactFormTitle: 'चौकशी पाठवा', contactFormName: 'तुमचे नाव', contactFormPhone: 'फोन नंबर', contactFormDiv: 'विभाग निवडा', contactFormDivCK: 'चेतन कुमार मोटर्स (4-व्हीलर/ट्रॅक्टर/जेसीबी)', contactFormDivUA: 'युनायटेड ऑटोमोबाइल (2-व्हीलर)', contactFormPart: 'पार्टचे नाव / वाहन मॉडेल', contactFormDetails: 'अतिरिक्त तपशील (पर्यायी)', contactFormSubmit: 'चौकशी पाठवा', footerDesc: 'कुही, नागपूरमधील तुमचा विश्वासार्ह ऑटो पार्ट्स गंतव्य। 1997 पासून अस्सल स्पेयर पार्ट्ससह ऑटोमोटिव समुदायाची सेवा.', footerQuickLinks: 'द्रुत लिंक्स', footerLinkHome: 'होम', footerLinkFeatured: 'विशेष पार्ट्स', footerLinkCategories: 'वर्गवार', footerLinkContact: 'संपर्क', footerLinkAllParts: 'सर्व पार्ट्स', footerDivisions: 'विभाग', footerHours: 'तास', footerHoursMF: 'सोम – शुक्र: सकाळी 8:30 – रात्री 8', footerHoursSat: 'शनिवार: बंद', footerHoursSun: 'रविवार: सकाळी 8:30 – रात्री 8', mobileHome: 'होम', mobileFeatured: 'विशेष पार्ट्स', mobileCategories: 'वर्गवार', mobileContact: 'संपर्क', mobileTheme: 'थीम बदला', mobileLang: 'भाषा: मराठी', toastMsg: 'चौकशी यशस्वीरित्या प्रेषित केली!', footerRights: 'सर्व हक्क राखीव.', mobileAllParts: 'सर्व पार्ट्स' }
+      en: { lang: 'en', heroTagline: 'Trusted since 1997 · Kuhi, Nagpur', heroTitleGrad: 'Genuine Auto Parts', heroTitleRest: 'For Every Vehicle', heroSubtitle: '11,500+ spare parts for cars, tractors, JCBs, farm equipment & 2-wheelers. <strong>Chetan Kumar Motors</strong> &amp; <strong>United Automobile</strong> — two expert divisions under one roof.', heroCtaBrowse: 'Browse Parts', heroCtaContact: 'Contact Us', marquee1: 'GENUINE PARTS', marquee2: 'TRUSTED since 1997', marquee3: '11500+ PARTS', marquee4: 'KUHI NAGPUR', divLabel: 'Our Divisions', divTitle: 'Two Expert Divisions, One Trusted Name', divDesc: 'Specialized teams for 4-wheeler/tractor/farm parts and 2-wheeler parts — serving Kuhi & greater Nagpur since 1997.', divToggleCK: '4-Wheeler & Farm', divToggleUA: '2-Wheeler', catLabel: 'Browse by Category', catTitle: 'What Are You Looking For?', catDesc: 'From car brake shoes to tractor PTO shafts — find the right part for your vehicle.', catAll: 'All Parts', catCar: 'Car Parts', catTractor: 'Tractor Parts', catFarm: 'Farm Implements', catTyres: 'Tyres', catJCB: 'JCB Parts', cat2Wheeler: '2-Wheeler Parts', featLabel: 'Featured Parts', featTitle: 'Commonly Asked For', featDesc: 'Parts customers ask us for often. Tap one to check availability on WhatsApp.', featEnquire: 'Enquire', statsLabel: 'Our Numbers', statsTitle: 'Built on Trust & Experience', statYears: 'Years of Service', statParts: 'Parts in Catalogue', statGenuine: 'Genuine Parts', statDivisions: 'Expert Divisions', brandLabel: 'Trusted Brands', brandTitle: 'We Stock Leading Brands', contactLabel: 'Get In Touch', contactTitle: 'Need a Part? Contact Us', contactDesc: "Can't find what you need? Call or WhatsApp — we'll source it for you.", contactInfoTitle: 'Contact Information', contactLocation: 'Location', contactLocationText: 'Kuhi, Nagpur, Maharashtra, India', contactCKM: 'Chetan Kumar Motors ', contactUA: 'United Automobile ', contactHours: 'Working Hours', contactHoursText: 'Mon – Fri: 8:30 AM – 8 PM<br>Saturday: Closed<br>Sunday: 8:30 AM – 8 PM', contactWhatsApp: 'WhatsApp Bandu Wanjari', contactDirections: 'Get Directions', contactFormTitle: 'Send an Enquiry', contactFormName: 'Your Name', contactFormPhone: 'Phone Number', contactFormDiv: 'Select Division', contactFormDivCK: 'Chetan Kumar Motors (4-Wheeler/Tractor/JCB)', contactFormDivUA: 'United Automobile (2-Wheeler)', contactFormPart: 'Part Name / Vehicle Model', contactFormDetails: 'Additional Details (optional)', contactFormSubmit: 'Send Enquiry', footerDesc: 'Your trusted auto parts destination in Kuhi, Nagpur. Serving the automotive community with genuine spare parts since 1997.', footerQuickLinks: 'Quick Links', footerLinkHome: 'Home', footerLinkFeatured: 'Featured Parts', footerLinkCategories: 'Categories', footerLinkContact: 'Contact', footerLinkAllParts: 'All Parts', footerDivisions: 'Divisions', footerHours: 'Hours', footerHoursMF: 'Mon – Fri: 8:30 AM – 8 PM', footerHoursSat: 'Saturday: Closed', footerHoursSun: 'Sunday: 8:30 AM – 8 PM', mobileHome: 'Home', mobileFeatured: 'Featured Parts', mobileCategories: 'Categories', mobileContact: 'Contact', mobileTheme: 'Toggle Theme', mobileLang: 'Language: English', toastMsg: 'Enquiry sent successfully! We will get back to you shortly.', footerRights: 'All rights reserved.', mobileAllParts: 'All Parts' },
+      hi: { lang: 'hi', heroTagline: 'विश्वसनीय सेवा सन 1997 से · कुही, नागपुर', heroTitleGrad: 'असली ऑटो पार्ट्स', heroTitleRest: 'हर वाहन के लिए', heroSubtitle: 'कार, ट्रैक्टर, जेसीबी, कृषि उपकरण और 2-व्हीलर के लिए 11,500+ स्पेयर पार्ट्स। <strong>चेतन कुमार मोटर्स</strong> और <strong>यूनाइटेड ऑटोमोबाइल</strong> — एक छत के नीचे दो विशेषज्ञ विभाग।', heroCtaBrowse: 'पार्ट्स देखें', heroCtaContact: 'संपर्क करें', marquee1: 'असली पार्ट्स', marquee2: 'विश्वसनीय सेवा सन 1997 से', marquee3: '11500+ पार्ट्स', marquee4: 'कुही नागपुर', divLabel: 'हमारे विभाग', divTitle: 'दो विशेषज्ञ विभाग, एक विश्वसनीय नाम', divDesc: '4-व्हीलर/ट्रैक्टर/कृषि पार्ट्स और 2-व्हीलर पार्ट्स के लिए विशेष टीमें — 1997 से कुही और महानगर नागपुर की सेवा।', divToggleCK: '4-व्हीलर और कृषि', divToggleUA: '2-व्हीलर', catLabel: 'श्रेणी के अनुसार ब्राउज़ करें', catTitle: 'आप क्या ढूंढ रहे हैं?', catDesc: 'कार ब्रेक शू से ट्रैक्टर पीटीओ शाफ्ट तक — अपने वाहन के लिए सही पार्ट खोजें।', catAll: 'सभी पार्ट्स', catCar: 'कार पार्ट्स', catTractor: 'ट्रैक्टर पार्ट्स', catFarm: 'कृषि उपकरण', catTyres: 'टायर', catJCB: 'जेसीबी पार्ट्स', cat2Wheeler: '2-व्हीलर पार्ट्स', featLabel: 'विशेष पार्ट्स', featTitle: 'अक्सर पूछे जाने वाले पार्ट्स', featDesc: 'ग्राहक ये पार्ट्स अक्सर पूछते हैं। व्हाट्सएप पर उपलब्धता जानने के लिए टैप करें।', featEnquire: 'पूछताछ करें', statsLabel: 'हमारे आंकड़े', statsTitle: 'विश्वास और अनुभव पर निर्मित', statYears: 'सेवा के वर्ष', statParts: 'कैटलॉग में पार्ट्स', statGenuine: 'असली पार्ट्स', statDivisions: 'विशेषज्ञ विभाग', brandLabel: 'विश्वसनीय ब्रांड', brandTitle: 'हम प्रमुख ब्रांड रखते हैं', contactLabel: 'संपर्क करें', contactTitle: 'पार्ट चाहिए? संपर्क करें', contactDesc: 'जो चाहिए वो नहीं मिल रहा? कॉल या व्हाट्सएप करें — हम ढूंढ कर देंगे।', contactInfoTitle: 'संपर्क जानकारी', contactLocation: 'स्थान', contactLocationText: 'कुही, नागपुर, महाराष्ट्र, भारत', contactCKM: 'चेतन कुमार मोटर्स (4-व्हीलर)', contactUA: 'यूनाइटेड ऑटोमोबाइल (2-व्हीलर)', contactHours: 'कार्य समय', contactHoursText: 'सोम – शुक्र: सुबह 8:30 – रात 8 बजे<br>शनिवार: बंद<br>रविवार: सुबह 8:30 – रात 8 बजे', contactWhatsApp: 'व्हाट्सएप बंदू वांजरी', contactDirections: 'दिशा प्राप्त करें', contactFormTitle: 'पूछताछ भेजें', contactFormName: 'आपका नाम', contactFormPhone: 'फ़ोन नंबर', contactFormDiv: 'विभाग चुनें', contactFormDivCK: 'चेतन कुमार मोटर्स (4-व्हीलर/ट्रैक्टर/जेसीबी)', contactFormDivUA: 'यूनाइटेड ऑटोमोबाइल (2-व्हीलर)', contactFormPart: 'पार्ट का नाम / वाहन मॉडल', contactFormDetails: 'अतिरिक्त विवरण (वैकल्पिक)', contactFormSubmit: 'पूछताछ भेजें', footerDesc: 'कुही, नागपुर में आपका विश्वसनीय ऑटो पार्ट्स गंतव्य। 1997 से असली स्पेयर पार्ट्स के साथ ऑटोमोटिव समुदाय की सेवा।', footerQuickLinks: 'त्वरित लिंक', footerLinkHome: 'होम', footerLinkFeatured: 'विशेष पार्ट्स', footerLinkCategories: 'श्रेणियाँ', footerLinkContact: 'संपर्क', footerLinkAllParts: 'सभी पार्ट्स', footerDivisions: 'विभाग', footerHours: 'समय', footerHoursMF: 'सोम – शुक्र: सुबह 8:30 – रात 8 बजे', footerHoursSat: 'शनिवार: बंद', footerHoursSun: 'रविवार: सुबह 8:30 – रात 8 बजे', mobileHome: 'होम', mobileFeatured: 'विशेष पार्ट्स', mobileCategories: 'श्रेणियाँ', mobileContact: 'संपर्क', mobileTheme: 'थीम बदलें', mobileLang: 'भाषा: हिन्दी', toastMsg: 'पूछताछ सफलतापूर्वक भेजी गई!', footerRights: 'सर्वाधिकार सुरक्षित.', mobileAllParts: 'सभी पार्ट्स' },
+      mr: { lang: 'mr', heroTagline: 'विश्वासार्ह सेवा 1997 पासून · कुही, नागपूर', heroTitleGrad: 'अस्सल ऑटो पार्ट्स', heroTitleRest: 'प्रत्येक वाहनासाठी', heroSubtitle: 'कार, ट्रॅक्टर, जेसीबी, शेती उपकरणे आणि 2-व्हीलरसाठी 11,500+ स्पेयर पार्ट्स। <strong>चेतन कुमार मोटर्स</strong> आणि <strong>युनायटेड ऑटोमोबाइल</strong> — एका छतखाली दोन तज्ज्ञ विभाग.', heroCtaBrowse: 'पार्ट्स पहा', heroCtaContact: 'संपर्क करा', marquee1: 'अस्सल पार्ट्स', marquee2: 'विश्वासार्ह सेवा 1997 पासून', marquee3: '11500+ पार्ट्स', marquee4: 'कुही नागपूर', divLabel: 'आमचे विभाग', divTitle: 'दोन तज्ज्ञ विभाग, एक विश्वासार्ह नाव', divDesc: '4-व्हीलर/ट्रॅक्टर/शेती पार्ट्स आणि 2-व्हीलर पार्ट्ससाठी विशेष टीम — 1997 पासून कुही आणि महानगर नागपूरची सेवा.', divToggleCK: '4-व्हीलर आणि शेती', divToggleUA: '2-व्हीलर', catLabel: 'वर्गानुसार ब्राउज़ करा', catTitle: 'तुम्हाला काय हवे आहे?', catDesc: 'कार ब्रेक शूपासून ट्रॅक्टर पीटीओ शाफ्टपर्यंत — तुमच्या वाहनासाठी योग्य पार्ट शोधा.', catAll: 'सर्व पार्ट्स', catCar: 'कार पार्ट्स', catTractor: 'ट्रॅक्टर पार्ट्स', catFarm: 'शेती उपकरणे', catTyres: 'टायर', catJCB: 'जेसीबी पार्ट्स', cat2Wheeler: '2-व्हीलर पार्ट्स', featLabel: 'विशेष पार्ट्स', featTitle: 'नेहमी विचारले जाणारे पार्ट्स', featDesc: 'ग्राहक हे पार्ट्स नेहमी विचारतात. व्हॉट्सॲपवर उपलब्धता जाणण्यासाठी टॅप करा.', featEnquire: 'चौकशी करा', statsLabel: 'आमची संख्या', statsTitle: 'विश्वास आणि अनुभवावर बांधलेले', statYears: 'सेवेचे वर्षे', statParts: 'कॅटलॉगमधील पार्ट्स', statGenuine: 'अस्सल पार्ट्स', statDivisions: 'तज्ज्ञ विभाग', brandLabel: 'विश्वासार्ह ब्रँड', brandTitle: 'आम्ही प्रमुख ब्रँड ठेवतो', contactLabel: 'संपर्क करा', contactTitle: 'पार्ट हवा आहे? संपर्क करा', contactDesc: 'जे हवे ते मिळत नाही? कॉल किंवा व्हॉट्सॲप करा — आम्ही शोधून देऊ.', contactInfoTitle: 'संपर्क माहिती', contactLocation: 'स्थान', contactLocationText: 'कुही, नागपूर, महाराष्ट्र, भारत', contactCKM: 'चेतन कुमार मोटर्स (4-व्हीलर)', contactUA: 'युनायटेड ऑटोमोबाइल (2-व्हीलर)', contactHours: 'कार्य समय', contactHoursText: 'सोम – शुक्र: सकाळी 8:30 – रात्री 8<br>शनिवार: बंद<br>रविवार: सकाळी 8:30 – रात्री 8', contactWhatsApp: 'व्हॉट्सॲप बंदू वांजरी', contactDirections: 'दिशा मिळवा', contactFormTitle: 'चौकशी पाठवा', contactFormName: 'तुमचे नाव', contactFormPhone: 'फोन नंबर', contactFormDiv: 'विभाग निवडा', contactFormDivCK: 'चेतन कुमार मोटर्स (4-व्हीलर/ट्रॅक्टर/जेसीबी)', contactFormDivUA: 'युनायटेड ऑटोमोबाइल (2-व्हीलर)', contactFormPart: 'पार्टचे नाव / वाहन मॉडेल', contactFormDetails: 'अतिरिक्त तपशील (पर्यायी)', contactFormSubmit: 'चौकशी पाठवा', footerDesc: 'कुही, नागपूरमधील तुमचा विश्वासार्ह ऑटो पार्ट्स गंतव्य। 1997 पासून अस्सल स्पेयर पार्ट्ससह ऑटोमोटिव समुदायाची सेवा.', footerQuickLinks: 'द्रुत लिंक्स', footerLinkHome: 'होम', footerLinkFeatured: 'विशेष पार्ट्स', footerLinkCategories: 'वर्गवार', footerLinkContact: 'संपर्क', footerLinkAllParts: 'सर्व पार्ट्स', footerDivisions: 'विभाग', footerHours: 'तास', footerHoursMF: 'सोम – शुक्र: सकाळी 8:30 – रात्री 8', footerHoursSat: 'शनिवार: बंद', footerHoursSun: 'रविवार: सकाळी 8:30 – रात्री 8', mobileHome: 'होम', mobileFeatured: 'विशेष पार्ट्स', mobileCategories: 'वर्गवार', mobileContact: 'संपर्क', mobileTheme: 'थीम बदला', mobileLang: 'भाषा: मराठी', toastMsg: 'चौकशी यशस्वीरित्या प्रेषित केली!', footerRights: 'सर्व हक्क राखीव.', mobileAllParts: 'सर्व पार्ट्स' }
     };
-    let curLang = localStorage.getItem('lang') || 'en';
+    let curLang = localStorage.getItem('lang') || (function () {
+      var n = (navigator.language || 'en').toLowerCase();
+      return n.indexOf('mr') === 0 ? 'mr' : n.indexOf('hi') === 0 ? 'hi' : 'en';
+    })();
 
     function toggleLangMenu() { document.getElementById('langDropdown').classList.toggle('open') }
     document.addEventListener('click', e => { if (!e.target.closest('#langDropdown')) { var ld = document.getElementById('langDropdown'); if (ld) ld.classList.remove('open') } });
@@ -3989,7 +4039,7 @@
       var ht = document.getElementById('heroTagline'); if (ht) ht.innerHTML = '<i class="fas fa-bolt"></i> ' + t.heroTagline;
       var hti = document.getElementById('heroTitle'); if (hti) hti.innerHTML = '<span class="grad-text">' + t.heroTitleGrad + '</span><br>' + t.heroTitleRest;
       var hs = document.getElementById('heroSubtitle'); if (hs) hs.innerHTML = t.heroSubtitle;
-      var hv = document.getElementById('heroVehicles'); if (hv) { var v = hv.querySelectorAll('span'); var vk = ['Car', 'Tractor', 'JCB', 'Farm', '2Wheeler', 'Tyres']; v.forEach((s, i) => { var ic = s.querySelector('i'); s.innerHTML = ''; if (ic) s.appendChild(ic); s.appendChild(document.createTextNode(' ' + t['heroVehicle' + vk[i]])) }) }
+      var hv = document.getElementById('heroVehicles'); if (hv) { var v = hv.querySelectorAll('span'); var HV = { en: ['Cars', 'Tractors', 'JCB', 'Farm Equipment', '2-Wheelers', 'Tyres'], hi: ['कार', 'ट्रैक्टर', 'जेसीबी', 'कृषि उपकरण', '2-व्हीलर', 'टायर'], mr: ['कार', 'ट्रॅक्टर', 'जेसीबी', 'शेती उपकरणे', '2-व्हीलर', 'टायर'] }; var hvl = HV[curLang] || HV.en; v.forEach((s, i) => { if (!hvl[i]) return; var ic = s.querySelector('i'); s.innerHTML = ''; if (ic) s.appendChild(ic); s.appendChild(document.createTextNode(' ' + hvl[i])) }) }
       var hc = document.getElementById('heroCta'); if (hc) { var cb = hc.querySelectorAll('a'); if (cb[0]) { var ts = cb[0].querySelector('.text'); if (ts) ts.innerHTML = '<i class="fas fa-cogs"></i> ' + t.heroCtaBrowse } if (cb[1]) cb[1].textContent = t.heroCtaContact }
 
       var mi = document.querySelectorAll('.marquee-item'); var mk = ['marquee1', 'marquee2', 'marquee3', 'marquee4']; mi.forEach((m, i) => m.textContent = t[mk[i % 4]]);
@@ -4013,51 +4063,6 @@
 
     function switchLang(lang) { curLang = lang; localStorage.setItem('lang', lang); applyLang() }
     function selectLang(lang) { curLang = lang; localStorage.setItem('lang', lang); applyLang(); document.getElementById('langModal').classList.remove('show') }
-
-    (function () {
-      const dot = document.getElementById('cursorDot');
-      const ring = document.getElementById('cursorRing');
-      if (!dot || !ring) return;
-      let mx = 0, my = 0, rx = 0, ry = 0;
-      let hasMoved = false;
-      let isMobile = window.innerWidth <= 768;
-      document.addEventListener('mousemove', e => {
-        if (isMobile) return;
-        mx = e.clientX; my = e.clientY;
-        if (!hasMoved) {
-          dot.style.opacity = '1';
-          ring.style.opacity = '1';
-          hasMoved = true;
-        }
-      });
-      document.addEventListener('mouseleave', () => {
-        dot.style.opacity = '0';
-        ring.style.opacity = '0';
-        hasMoved = false;
-      });
-      function animateCursor() {
-        if (isMobile) return;
-        rx += (mx - rx) * 0.15;
-        ry += (my - ry) * 0.15;
-        dot.style.left = mx + 'px'; dot.style.top = my + 'px';
-        ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
-        requestAnimationFrame(animateCursor);
-      }
-      animateCursor();
-      document.querySelectorAll('a,button,input,textarea,select,.cat-chip,.carousel-card,.testi-card,.stat-card,.div-card').forEach(el => {
-        el.addEventListener('mouseenter', () => { dot.classList.add('hover'); ring.classList.add('hover') });
-        el.addEventListener('mouseleave', () => { dot.classList.remove('hover'); ring.classList.remove('hover') });
-      });
-      window.addEventListener('resize', () => {
-        isMobile = window.innerWidth <= 768;
-        if (isMobile) {
-          dot.style.opacity = '0';
-          ring.style.opacity = '0';
-        }
-      });
-    })();
-
-
 
     // Awwwards Cinematic Text Reveal
     (function () {
@@ -4083,81 +4088,7 @@
     })();
 
     applyLang();
-    if (!localStorage.getItem('lang')) {
-      window.addEventListener('load', () => {
-        setTimeout(() => { document.getElementById('langModal').classList.add('show') }, 500);
-      });
-    }
 
-    // Dynamic Loader Progress Controller
-    (function () {
-      const loader = document.getElementById('pageLoader');
-      const barInner = document.getElementById('loaderBarInner');
-      const percentText = document.getElementById('loaderPercent');
-      if (!loader || !barInner || !percentText) return;
-
-      let progress = 0;
-      let loaded = false;
-
-      window.addEventListener('load', () => {
-        loaded = true;
-      });
-
-      const timer = setInterval(() => {
-        if (loaded) {
-          progress += Math.random() * 15 + 5;
-        } else {
-          if (progress < 80) {
-            progress += Math.random() * 4 + 1;
-          } else if (progress < 96) {
-            progress += Math.random() * 0.8 + 0.1;
-          }
-        }
-
-        if (progress >= 100) {
-          progress = 100;
-          clearInterval(timer);
-          barInner.style.width = '100%';
-          percentText.textContent = '100%';
-
-          setTimeout(() => {
-            loader.classList.add('hidden');
-          }, 350);
-        } else {
-          const rounded = Math.floor(progress);
-          barInner.style.width = rounded + '%';
-          percentText.textContent = rounded + '%';
-        }
-      }, 35);
-
-      setTimeout(() => {
-        if (!loader.classList.contains('hidden')) {
-          clearInterval(timer);
-          barInner.style.width = '100%';
-          percentText.textContent = '100%';
-          loader.classList.add('hidden');
-        }
-      }, 5000);
-    })();
-
-    (function () {
-      const canvas = document.getElementById('noiseCanvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight }
-      resize(); window.addEventListener('resize', resize);
-      function generateNoise() {
-        const imageData = ctx.createImageData(canvas.width, canvas.height);
-        const data = imageData.data;
-        for (let i = 0; i < data.length; i += 4) {
-          const v = Math.random() * 255;
-          data[i] = v; data[i + 1] = v; data[i + 2] = v; data[i + 3] = 12;
-        }
-        ctx.putImageData(imageData, 0, 0);
-      }
-      generateNoise();
-      setInterval(generateNoise, 100);
-    })();
 
     function toggleTheme() {
       const themeBtn = document.getElementById('themeBtn');
@@ -4211,14 +4142,6 @@
     function toggleDivisionMenu() { document.getElementById('divDropdown').classList.toggle('open') }
     document.addEventListener('click', e => { if (!e.target.closest('#divDropdown')) document.getElementById('divDropdown').classList.remove('open') });
 
-    function switchDivision(div) {
-      document.querySelectorAll('.div-dropdown-menu a').forEach(a => a.classList.toggle('dd-active', a.dataset.div === div));
-      document.getElementById('mobileMenu').classList.remove('open');
-      document.getElementById('hamburger').classList.remove('open');
-      var ov = document.getElementById('mobileOverlay'); if (ov) ov.classList.remove('show');
-      document.body.style.overflow = '';
-      document.getElementById('categories').scrollIntoView({ behavior: 'smooth' });
-    }
 
     let lastScroll = 0;
     window.addEventListener('scroll', () => {
@@ -4272,22 +4195,24 @@
     document.querySelectorAll('.stats-grid').forEach(el => statsObserver.observe(el));
 
     const featured = [
-      { name: 'Brake Shoe Set', cat: 'Car Parts', icon: 'fa-car', div: 'CKM' },
-      { name: 'Tractor PTO Shaft', cat: 'Tractor Parts', icon: 'fa-tractor', div: 'CKM' },
-      { name: 'JCB Hydraulic Cylinder', cat: 'JCB Parts', icon: 'fa-hard-hat', div: 'CKM' },
-      { name: 'Car Brake Pad Set', cat: 'Car Parts', icon: 'fa-car', div: 'CKM' },
-      { name: 'Farm Cultivator Blade', cat: 'Farm Implements', icon: 'fa-seedling', div: 'CKM' },
-      { name: 'Car Tyre 195/65 R15', cat: 'Tyres', icon: 'fa-circle', div: 'CKM' }
+      { name: 'Brake Shoe Set', cat: 'Car Parts', catKey: 'fcCar', icon: 'fa-car', div: 'CKM' },
+      { name: 'Tractor PTO Shaft', cat: 'Tractor Parts', catKey: 'fcTractor', icon: 'fa-tractor', div: 'CKM' },
+      { name: 'Bendix (starter drive)', cat: 'Car / Tractor / JCB', catKey: 'fcMix', icon: 'fa-hard-hat', div: 'CKM' },
+      { name: 'Clutch Plate', cat: '2-Wheeler Parts', catKey: 'fc2w', icon: 'fa-motorcycle', div: 'UA' },
+      { name: 'Brake Shoe (bike)', cat: '2-Wheeler Parts', catKey: 'fc2w', icon: 'fa-motorcycle', div: 'UA' },
+      { name: 'Car Brake Pad Set', cat: 'Car Parts', catKey: 'fcCar', icon: 'fa-car', div: 'CKM' },
+      { name: 'Farm Cultivator Blade', cat: 'Farm Implements', catKey: 'fcFarm', icon: 'fa-seedling', div: 'CKM' },
+      { name: 'Bearing', cat: 'All vehicles', catKey: 'fcAll', icon: 'fa-circle', div: 'CKM' }
     ];
     const featuredTrack = document.getElementById('featuredTrack');
     if (featuredTrack) {
-      featuredTrack.innerHTML = featured.map(f => `
+      featuredTrack.innerHTML = featured.map((f, i) => `
         <div class="carousel-card">
           <div class="cc-img"><i class="fas ${f.icon}"></i><span class="cc-tag">${f.div}</span></div>
           <div class="cc-body">
-            <h4>${f.name}</h4>
-            <div class="cc-cat">${f.cat}</div>
-            <button class="cc-enq" onclick="enquirePart('${f.name.replace(/'/g, "\\'")}', '${f.div}')"><i class="fas fa-envelope"></i> Enquire</button>
+            <h4 data-si="f${i}">${f.name}</h4>
+            <div class="cc-cat" data-si="${f.catKey}">${f.cat}</div>
+            <button class="cc-enq" onclick="enquirePart('${f.name.replace(/'/g, "\\'")}', '${f.div}')"><i class="fab fa-whatsapp"></i> <span data-si="enquire">Enquire</span></button>
           </div>
         </div>
       `).join('');
@@ -4297,10 +4222,14 @@
       el.scrollBy({ left: dir * 300, behavior: 'smooth' });
     }
     function enquirePart(name, div) {
+      if (window.Site) { Site.enquire({ name: name, cat: div === 'UA' ? 'twowheeler' : 'car' }); return; }
       document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
       var ep = document.getElementById('enqPart'); if (ep) ep.value = name;
-      var ed = document.getElementById('enqDivision'); if (ed && div) ed.value = (div.toLowerCase() === 'ckm' ? 'ck' : 'ua');
-      showToast('Enquiry for: ' + name, 'success');
+    }
+    function heroSearch(e) {
+      e.preventDefault();
+      var q = document.getElementById('heroSearchInput').value.trim();
+      location.href = 'products.html' + (q ? '#q=' + encodeURIComponent(q) : '');
     }
 
 
@@ -4355,7 +4284,8 @@
   <a href="https://wa.me/919922324409" target="_blank" class="fab-whatsapp" aria-label="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+  <script src="assets/site.js?v=20261222"></script>
+  <script src="assets/home.js?v=20261222"></script>
 </body>
 
 </html>

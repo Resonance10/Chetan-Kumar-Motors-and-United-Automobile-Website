@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://resonance10.github.io/Chetan-Kumar-Motors-and-United-Automobile-Website/sitemap.xml
